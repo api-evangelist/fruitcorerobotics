@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fruitcorerobotics is a robotics company focused on developing automated fruit harvesting solutions. Public information about the company is limited; it appears in secondary-market listings and its primary domain fruitcorerobotics.com is currently for sale, indicating no active corporate website is available at this time.
+Fruitcorerobotics develops industrial physical AI platforms for automated fruit harvesting and agricultural robotics. Their solutions enable simple, economical automation with fast setup, high quality, and strong support, targeting growers seeking efficient, scalable technology. The company presents its offerings on a German-language site highlighting AI-driven robotics for the fruit industry.
 
 **Areas:** Company · Robotics · Agriculture · Automation · Harvest
 
@@ -86,11 +86,15 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/fruitcorerobotics)
+- [Website](https://www.fruitcore-robotics.com)
+- [Documentation](https://developer.fruitcore-robotics.com/)
+- [Getting started](https://developer.fruitcore-robotics.com/knowledge-base/start/)
+- [Support](https://www.fruitcore-robotics.com/contact-support)
+- [Privacy policy](https://www.fruitcore-robotics.com/datenschutz)
 
 ## API Evangelist rating
 
-**Kin Score 2.2** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 2.2** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
